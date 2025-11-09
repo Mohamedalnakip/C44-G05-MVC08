@@ -1,0 +1,13 @@
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.sourcelink.json
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+C:\Users\Ahmed khaled\Source\Repos\Gym-Management-Project\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
